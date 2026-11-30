@@ -16,76 +16,87 @@ The most recent five-year period at Pathways of Southwest Pennsylvania involved 
 
 ## Professional experience
 
-### Pathways of Southwest Pennsylvania — Washington, Pennsylvania
+### Pathways of Southwest Pennsylvania | March 2021 – March 2026
 
 #### IT Operations Manager | December 2023 – March 2026
-- Managed IT operations supporting approximately 185 employees and approximately 500 devices across laptops, servers, mobile phones, and iPads.
-- Supervised two technicians while retaining responsibility for escalations and continued administration of Microsoft 365, Entra ID, Active Directory, and Intune.
-- Shifted the role toward operational oversight and delegation while remaining hands-on for escalations and key infrastructure work.
-- Continued administration of MFA, Conditional Access, and SSO integrations.
-- Coordinated endpoint security operations involving CrowdStrike and SentinelOne, including policy and exclusion administration, alert review, and investigation with the managed service provider. This was coordinated security operations support, not independent SOC ownership.
-- Introduced Auvik network monitoring near the end of the role.
-- Led a separate infrastructure lifecycle effort to decommission or archive ten additional physical and virtual servers. This was distinct from the five file servers retired during the SharePoint migration.
-- Supported deployment of cloud-based security, fire, and police systems to ten multi-occupant group homes.
+- Managed day-to-day IT operations supporting approximately 185 employees and 500 devices across laptops, servers, mobile phones, and iPads.
+- Supervised two technical support employees, setting priorities, handling escalations, establishing procedures, and supporting their development.
+- Continued administration of Microsoft Entra ID and Active Directory, including identity lifecycle, groups, permissions, and access controls.
+- Designed and implemented the organization-wide MFA rollout, Conditional Access policies, user enrollment, exception handling, and troubleshooting.
+- Supported enterprise SSO integrations and Windows Hello for Business.
+- Administered CrowdStrike and SentinelOne policies and exclusions; reviewed alerts and coordinated security investigations with external providers.
+- Coordinated endpoint isolation and remediation with the appropriate technicians and MSP rather than representing malware remediation as work performed independently.
+- Continued reducing legacy infrastructure, including a separate group of ten physical and virtual servers decommissioned or archived beyond the five file servers retired during the SharePoint migration.
+- Introduced Auvik network monitoring to improve infrastructure visibility and support more proactive issue identification.
+- Continued Microsoft licensing reviews and optimization, contributing to recurring technology cost reductions.
+- Worked across Microsoft 365, endpoint, identity, and infrastructure escalations while shifting more routine administration to the support team.
 
 #### IT Operations Analyst | October 2022 – December 2023
-- Implemented Microsoft Intune for modern endpoint management, including enrollment, configuration, compliance, and application-management capabilities.
-- Implemented Windows Autopilot, automating approximately 99% of endpoint provisioning.
-- Administered Microsoft Entra ID and Active Directory as the organization moved away from traditional domain enrollment.
-- Implemented organization-wide MFA and Conditional Access policies; handled user enrollment, exceptions, and troubleshooting.
-- Supported third-party SSO integrations and identity-related access issues.
-- Completed the Entra ID Connect migration to a newer server/operating-system platform. The work began in the IT Support Specialist role and was completed in this role.
-- Helped move approximately 95% of endpoints to Entra ID join.
-- Continued Microsoft 365 modernization and infrastructure lifecycle work.
+- Designed and implemented the organization's Microsoft Intune environment, establishing device enrollment, configuration profiles, compliance policies, application deployment, and endpoint management processes.
+- Implemented Windows Autopilot, automating approximately 99% of endpoint provisioning and creating a more consistent deployment process.
+- Helped transition approximately 95% of endpoints to Entra ID join, reducing reliance on traditional domain-joined devices.
+- Administered Microsoft Entra ID and Active Directory, including users, groups, permissions, and directory synchronization.
+- Continued and completed the Entra ID Connect migration to a newer server and operating system.
+- Implemented and administered MFA, Conditional Access, and third-party SSO integrations.
+- Supported Windows Hello for Business and related authentication workflows.
+- Continued server retirement and cloud modernization work, reducing dependence on aging on-premises infrastructure.
+- Shared responsibility for Microsoft 365 administration, larger technical projects, escalations, and operational support.
 
 #### IT Support Specialist | March 2021 – October 2022
-- Operated as a one-person internal helpdesk supporting approximately 185 users and 500 devices, after helpdesk services were brought in-house from an MSP.
-- Led OneDrive adoption and SharePoint Online file-services migration work, helping move the organization away from aging file-server dependency.
-- Convinced executive management to move file services to SharePoint Online; the migration enabled decommissioning of five aging on-premises file servers.
-- Began the Entra ID Connect migration later completed in the IT Operations Analyst role.
-- Led migration to Vasion print management during the PrintNightmare period; reduced the printer fleet from 53 to 26 devices (approximately 51%).
-- Identified Microsoft licensing optimizations that reduced recurring costs by more than $1,000 per month.
-- Provided direct user support, troubleshooting, onboarding/offboarding assistance, and access support.
+- Helped bring helpdesk operations in-house from an underperforming managed service provider, establishing internal ownership of support for an environment of approximately 185 employees and 500 devices.
+- Led the migration of file services to SharePoint Online and OneDrive, enabling the retirement of five aging file servers.
+- Participated in the Entra ID Connect migration, beginning work that continued through the Operations Analyst role.
+- Led a Vasion print management migration during the PrintNightmare period, reducing the printer fleet from 53 devices to 26 — approximately a 51% reduction.
+- Identified and implemented Microsoft licensing optimizations that reduced recurring costs by more than $1,000 per month.
+- Supported user lifecycle operations, troubleshooting, access requests, and Microsoft 365 services.
+- Worked in a lean support model, balancing direct end-user support with larger infrastructure and modernization initiatives.
 
-**Pathways environment and scope:** When employment began, the organization had moved from on-premises Exchange to Office 365 and had started using Teams during the COVID period, but had not yet adopted OneDrive, SharePoint Online, Intune, Azure-based endpoint management, SSO, or MFA in a meaningful way. The environment remained dependent on aging Dell servers. Across the two distinct server-reduction efforts, five file servers were retired through the SharePoint migration and ten additional physical/virtual servers were later decommissioned or archived.
+#### Additional Pathways projects and platforms
+- Supported cloud-based fire, security, and police systems deployed across ten multi-occupant group homes.
+- Worked with Datto for Microsoft 365 backup and recovery and Barracuda for email archiving.
+- Supported a modernization effort that moved the organization beyond its initial limited hybrid setup, expanding use of Microsoft 365, SharePoint Online, OneDrive, Intune, Entra ID, and cloud-managed endpoints.
 
-### ConnectiveRx
-**Technical Support Specialist | October 2019 – March 2020**
-- Provided internal technical support in an organization of approximately 1,500 employees.
-- Deployed and configured employee laptops and workstations.
-- Supported onboarding and offboarding, VPN and remote-access setup, and connectivity troubleshooting.
-- Contributed to the rapid COVID-era transition to remote work, helping employees get equipment and remote connectivity working at scale.
-- Active Directory and Group Policy administration were handled by a separate team; this role is not represented as ownership of those services.
+### GreenDot Active Solutions | February 2016 – September 2019
+**Systems Engineer / Microsoft 365 & Active Directory Specialist**
+- Provided systems engineering and technical support across multiple customer environments in an MSP setting.
+- Supported customers modernizing Microsoft environments through Office 365 and Azure adoption.
+- Administered and supported Active Directory and Microsoft 365 services across customer organizations.
+- Supported on-premises Exchange and Exchange Online, including migrations from on-premises Exchange to Exchange Online.
+- Implemented and supported Microsoft Teams and related collaboration services.
+- Worked with Sophos firewalls, Ubiquiti managed switches, and wireless access points.
+- Supported infrastructure and Microsoft platform troubleshooting across multiple client environments.
 
-### GreenDot Active Solutions
-**Systems Engineer / Microsoft 365 & Active Directory Specialist | February 2016 – September 2019**
-- Delivered systems engineering and technical support across multiple customer environments in an MSP setting.
-- Supported customer modernization efforts involving Azure and Office 365.
-- Worked with Active Directory and Microsoft 365 environments.
-- Supported migrations from on-premises Exchange to Exchange Online.
-- Implemented and supported Microsoft Teams.
-- Worked with Sophos firewalls and Ubiquiti managed switches and wireless access points.
-- Provided customer-facing infrastructure support across varied environments.
+### ConnectiveRx | October 2019 – March 2020
+**Technical Support Specialist**
+- Provided internal IT support for an organization of approximately 1,500 employees.
+- Deployed and configured employee laptops and workstations and supported onboarding and offboarding.
+- Configured VPN and remote-access connectivity and troubleshot remote connection issues.
+- Contributed to the rapid transition to remote work at the onset of COVID-19, helping deploy equipment and establish connectivity for approximately 1,500 employees.
+- Worked within the endpoint and user-support function; Active Directory and Group Policy were handled by a separate team.
 
-### Delta Technologies
-**IT Field Operations Specialist | 2014 – 2016**
-- Worked independently in the field installing, maintaining, and supporting monitoring equipment.
-- Worked with sensors, 4G modems, and cellular antennas used in remote monitoring deployments.
-- Supported field installations involving wells, lines, and tanks, including connectivity and equipment troubleshooting.
+### Delta Technologies | 2014 – 2016
+**IT Field Operations Specialist**
+- Independently installed, calibrated, and maintained water-level and flow sensors on wells, lines, and tanks.
+- Installed, configured, and maintained 4G modems and cellular antennas used for remote connectivity and field data transmission.
+- Served as the sole field employee for this work, independently handling site contacts and field responsibilities.
+- Worked in demanding outdoor conditions and at elevated locations, including work on water tanks approximately 20 feet high.
 
-### Washington & Jefferson College
-**Helpdesk Supervisor | 2012 – 2014**
-- Oversaw helpdesk support operations and worked directly in the service desk environment.
-- Used ConnectWise to manage and work the ticket queue.
-- Managed endpoint systems and software licenses in addition to handling support tickets.
+### Washington & Jefferson College | 2012 – 2014
+**Helpdesk Supervisor**
+- Provided standard helpdesk and end-user technical support.
+- Provided technical training and day-to-day guidance to student workers.
+- Assigned shifts and coordinated student-worker coverage and support responsibilities.
 
-### Sauer Incorporated
-**Associate Systems Administrator | 2008 – 2012**
-- Held an Associate Systems Administrator position supporting the organization's IT environment.
-- The source career record currently confirms the employer, title, and dates but does not provide enough verified task-level detail to responsibly expand this entry further.
+### Sauer Incorporated | 2008 – 2012
+**Associate Systems Administrator**
+- Supported internal corporate IT operations.
+- Managed the ConnectWise service desk queue, handling tickets and coordinating resolution of employee technology issues.
+- Managed endpoint support and software licensing.
+- Supported employee onboarding and offboarding.
+- **Scope distinction:** This role did not include administration of Active Directory, Exchange, or Windows servers.
 
-### Nauticom Internet Services
-**Help Desk Support Technician | 2004 – 2008**
+### Nauticom Internet Services | 2004 – 2008
+**Help Desk Support Technician**
 - Began IT career in ISP technical support.
 - Supported customers with internet-service and related technical-support issues.
 - Nauticom was acquired by Consolidated Communications in 2008; the role is listed under the employer name used during the employment period.

@@ -1,8 +1,68 @@
 {
   "name": "Tim Reams",
-  "headline": "IT Infrastructure, Microsoft Cloud and IT Operations Professional",
+  "headline": "IT Infrastructure, Microsoft Cloud, Identity, Endpoint Management and IT Operations Professional",
   "experience_years": 22,
   "experience_start_year": 2004,
+  "career_history": [
+    {
+      "employer": "Pathways of Southwest Pennsylvania",
+      "start": "2021-03",
+      "end": "2026-03",
+      "positions": [
+        {
+          "title": "IT Support Specialist",
+          "start": "2021-03",
+          "end": "2022-10"
+        },
+        {
+          "title": "IT Operations Analyst",
+          "start": "2022-10",
+          "end": "2023-12"
+        },
+        {
+          "title": "IT Operations Manager",
+          "start": "2023-12",
+          "end": "2026-03"
+        }
+      ]
+    },
+    {
+      "employer": "ConnectiveRx",
+      "start": "2019-10",
+      "end": "2020-03",
+      "title": "Technical Support Specialist"
+    },
+    {
+      "employer": "GreenDot Active Solutions",
+      "start": "2016-02",
+      "end": "2019-09",
+      "title": "Systems Engineer / Microsoft 365 & Active Directory Specialist"
+    },
+    {
+      "employer": "Delta Technologies",
+      "start": "2014",
+      "end": "2016",
+      "title": "IT Field Operations Specialist"
+    },
+    {
+      "employer": "Washington & Jefferson College",
+      "start": "2012",
+      "end": "2014",
+      "title": "Helpdesk Supervisor"
+    },
+    {
+      "employer": "Sauer Incorporated",
+      "start": "2008",
+      "end": "2012",
+      "title": "Associate Systems Administrator"
+    },
+    {
+      "employer": "Nauticom Internet Services",
+      "start": "2004",
+      "end": "2008",
+      "title": "Help Desk Support Technician"
+    }
+  ],
   "specialties": [
     "Microsoft 365",
     "Exchange Online",
@@ -17,13 +77,15 @@
     "Multi-Factor Authentication",
     "Conditional Access",
     "Single Sign-On integrations",
+    "Windows Hello for Business",
     "Endpoint Management",
     "IT Operations",
     "Infrastructure Modernization",
     "Server Decommissioning",
     "Licensing Optimization",
     "IT Service Management",
-    "VPN and Remote Access"
+    "VPN and Remote Access",
+    "Field Sensor and Telemetry Equipment Support"
   ],
   "tools_and_platforms": [
     "CrowdStrike",
@@ -39,11 +101,25 @@
     "PowerShell",
     "Hyper-V"
   ],
-  "security_experience_scope": "Identity control implementation and endpoint security platform administration, alert review, and investigation coordination with an MSP. Not represented as independent SOC analyst, threat hunting, or dedicated security engineering experience.",
+  "measurable_outcomes": {
+    "employees_supported": 185,
+    "devices_supported": 500,
+    "autopilot_provisioning_automation_percent": 99,
+    "endpoints_entra_id_join_percent": 95,
+    "file_servers_retired_in_sharepoint_migration": 5,
+    "additional_servers_decommissioned_or_archived": 10,
+    "printers_before": 53,
+    "printers_after": 26,
+    "monthly_licensing_savings_usd_greater_than": 1000,
+    "group_homes_with_cloud_security_systems": 10,
+    "connectiverx_employee_population_approx": 1500
+  },
+  "security_experience_scope": "Identity control implementation and endpoint security platform administration, alert review, and investigation coordination with external providers. Endpoint isolation and remediation were coordinated with technicians and the MSP. Not represented as independent SOC analyst, threat hunting, dedicated security engineering, or independent malware remediation.",
   "scope_notes": [
-    "No Microsoft Defender experience is claimed.",
-    "ConnectiveRx Active Directory and Group Policy were managed by another team.",
-    "Five file servers were retired through SharePoint migration; ten additional physical and virtual servers were handled in a separate lifecycle effort."
+    "Five file servers were retired through the SharePoint migration; ten additional physical and virtual servers were a separate lifecycle effort.",
+    "ConnectiveRx Active Directory and Group Policy were managed by a separate team.",
+    "Sauer Incorporated work did not include Active Directory, Exchange, or Windows server administration.",
+    "No Microsoft Defender experience is claimed."
   ],
   "profile_url": "https://timreams.github.io/",
   "linkedin_url": "https://www.linkedin.com/in/tim-reams/"

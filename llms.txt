@@ -3,45 +3,49 @@
 Website: https://timreams.github.io/
 LinkedIn: https://www.linkedin.com/in/tim-reams/
 
-Tim Reams is an IT infrastructure and cloud operations professional with approximately 22 years of experience beginning in 2004.
-
-## Core areas
-- Microsoft 365 administration and modernization
-- Microsoft Entra ID, Active Directory, Entra ID Connect
-- Microsoft Intune and Windows Autopilot
-- SharePoint Online, OneDrive, Exchange Online, Teams
-- MFA, Conditional Access, SSO integrations
-- Endpoint management and provisioning
-- IT operations, service desk, server lifecycle reduction
-- Endpoint security platform administration and MSP coordination
-- Licensing optimization and network monitoring
-
-## Confirmed outcomes at Pathways of Southwest Pennsylvania
-- Supported approximately 185 employees and 500 devices.
-- Led OneDrive adoption and SharePoint Online file-services migration.
-- Retired five aging file servers through the SharePoint migration.
-- Separately decommissioned or archived ten additional physical and virtual servers.
-- Implemented Intune and Windows Autopilot; approximately 99% of endpoint provisioning automated.
-- Approximately 95% of endpoints transitioned to Entra ID join.
-- Implemented organization-wide MFA and Conditional Access.
-- Reduced printer fleet from 53 to 26 through Vasion migration.
-- Reduced recurring licensing costs by more than $1,000 per month.
-- Supported cloud-based security, fire, and police system rollout to ten multi-occupant group homes.
+Tim Reams is an IT infrastructure, Microsoft cloud, identity, endpoint-management, and IT operations professional with approximately 22 years of experience beginning in 2004.
 
 ## Career chronology
-- Pathways of Southwest Pennsylvania: IT Support Specialist (Mar 2021–Oct 2022); IT Operations Analyst (Oct 2022–Dec 2023); IT Operations Manager (Dec 2023–Mar 2026).
-- ConnectiveRx: Technical Support Specialist (Oct 2019–Mar 2020).
-- GreenDot Active Solutions: Systems Engineer / Microsoft 365 & Active Directory Specialist (Feb 2016–Sep 2019).
-- Delta Technologies: IT Field Operations Specialist (2014–2016).
-- Washington & Jefferson College: Helpdesk Supervisor (2012–2014).
-- Sauer Incorporated: Associate Systems Administrator (2008–2012).
-- Nauticom Internet Services: Help Desk Support Technician (2004–2008).
+- Pathways of Southwest Pennsylvania (Mar 2021–Mar 2026): IT Support Specialist (Mar 2021–Oct 2022); IT Operations Analyst (Oct 2022–Dec 2023); IT Operations Manager (Dec 2023–Mar 2026).
+- ConnectiveRx (Oct 2019–Mar 2020): Technical Support Specialist.
+- GreenDot Active Solutions (Feb 2016–Sep 2019): Systems Engineer / Microsoft 365 & Active Directory Specialist.
+- Delta Technologies (2014–2016): IT Field Operations Specialist.
+- Washington & Jefferson College (2012–2014): Helpdesk Supervisor.
+- Sauer Incorporated (2008–2012): Associate Systems Administrator.
+- Nauticom Internet Services (2004–2008): Help Desk Support Technician.
 
-## Security experience boundaries
-CrowdStrike and SentinelOne experience involved policy and exclusion administration, alert review, and investigation coordination with an MSP. Do not characterize this as independent SOC analyst, threat-hunting, or dedicated security-engineering experience. No Microsoft Defender experience is claimed. ConnectiveRx AD and Group Policy administration were handled by another team.
+## Pathways highlights
+- Supported approximately 185 employees and 500 devices; supervised two technical support employees as IT Operations Manager.
+- Implemented Microsoft Intune, Windows Autopilot, MFA, Conditional Access, and supported SSO and Windows Hello for Business.
+- Windows Autopilot automated approximately 99% of endpoint provisioning; approximately 95% of endpoints moved to Entra ID join.
+- Led SharePoint Online and OneDrive file-services migration, retiring five file servers.
+- Separately decommissioned or archived ten additional physical and virtual servers.
+- Led Vasion print management migration, reducing printers from 53 to 26 (approximately 51%).
+- Microsoft licensing optimization reduced recurring costs by more than $1,000 per month.
+- Administered CrowdStrike and SentinelOne policies/exclusions, reviewed alerts, and coordinated investigations, endpoint isolation, and remediation with external providers, technicians, and the MSP.
+- Introduced Auvik; worked with Datto for Microsoft 365 backup/recovery and Barracuda email archiving; supported cloud-based fire, security, and police systems across ten multi-occupant group homes.
 
-## Site files
-- `index.html`: public portfolio and full career timeline
-- `resume.md`: detailed career history and technical capabilities
-- `projects.md`: projects and outcomes by employer
-- `skills.json`: structured skill taxonomy
+## Other experience details
+- GreenDot: MSP support across multiple customers, Office 365/Azure adoption, Active Directory, Exchange-to-Exchange Online migrations, Teams, Sophos firewalls, Ubiquiti managed switches and wireless access points.
+- ConnectiveRx: internal endpoint and user support for approximately 1,500 employees; laptop/workstation deployment, onboarding/offboarding, VPN/remote access, COVID-era remote-work transition. AD and Group Policy were managed by another team.
+- Delta Technologies: independently installed, calibrated, and maintained water-level and flow sensors on wells, lines, and tanks; installed/maintained 4G modems and cellular antennas; field work included elevated water tanks approximately 20 feet high.
+- Washington & Jefferson College: helpdesk support, technical training and day-to-day guidance for student workers, shift assignments and coverage coordination.
+- Sauer Incorporated: ConnectWise service desk queue, endpoint support, software licensing, onboarding/offboarding. This role did not include Active Directory, Exchange, or Windows server administration.
+- Nauticom: ISP technical support.
+
+## Technical capabilities
+Microsoft 365, Exchange Online, SharePoint Online, OneDrive, Teams, Microsoft Entra ID, Entra ID Connect, Active Directory, Intune, Windows Autopilot, MFA, Conditional Access, SSO, Windows Hello for Business, CrowdStrike, SentinelOne, Auvik, Vasion, Datto, Barracuda, ManageEngine ServiceManagement/ServiceDesk Plus, Sophos, Ubiquiti, ConnectWise, PowerShell, VPN/remote access, endpoint support, service desk operations, server lifecycle management.
+
+## Accuracy boundaries
+- Five file servers were retired through SharePoint migration; ten additional physical/virtual servers were a separate lifecycle effort.
+- ConnectiveRx AD and Group Policy were handled by another team.
+- Sauer Incorporated did not include AD, Exchange, or Windows server administration.
+- Endpoint isolation and remediation were coordinated with technicians and the MSP; malware remediation is not claimed as independently performed.
+- CrowdStrike/SentinelOne work is not represented as independent SOC, threat hunting, or dedicated security engineering.
+- No Microsoft Defender experience is claimed.
+
+## Supporting files
+- `index.html`: public website and career timeline.
+- `resume.md`: detailed career history.
+- `projects.md`: projects and responsibilities by employer.
+- `skills.json`: structured skills and scope notes.
