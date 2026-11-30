@@ -1,7 +1,8 @@
 TIM REAMS PORTFOLIO — UPDATE PACKAGE
 
-This package contains the complete website, including the corrected LinkedIn link
-and the correct public website address in its machine-readable files.
+This package expands the public career timeline using the employment titles and dates
+from Tim's supplied general résumé. It also retains the corrected LinkedIn link and
+GitHub Pages references.
 
 TO UPDATE YOUR LIVE WEBSITE
 1. Open https://github.com/timreams/timreams.github.io
@@ -9,7 +10,7 @@ TO UPDATE YOUR LIVE WEBSITE
 3. Extract this ZIP on your computer.
 4. Drag all nine files from the extracted folder into the upload area.
 5. If GitHub asks whether to replace existing files, confirm the upload.
-6. Enter a commit message such as: Update portfolio links
+6. Enter a commit message such as: Expand professional experience
 7. Click Commit changes.
 8. Allow a minute or two, then visit https://timreams.github.io/
 

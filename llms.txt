@@ -25,7 +25,14 @@ LinkedIn: https://www.linkedin.com/in/tim-reams/
 - Reduced a printer fleet from 53 devices to 26 through print-management modernization.
 
 ## Experience
-See `resume.md` for the current career summary and `projects.md` for project details. Career dates and earlier employment history should be confirmed before relying on them.
+- Pathways of Southwest Pennsylvania (March 2021–March 2026): IT Support Specialist, IT Operations Analyst, IT Operations Manager.
+- ConnectiveRx (October 2019–March 2020): Technical Support Specialist.
+- GreenDot Active Solutions (February 2016–September 2019): Systems Engineer / Microsoft 365 & Active Directory Specialist.
+- Delta Technologies (2014–2016): IT Field Operations Specialist.
+- Washington & Jefferson College (2012–2014): Helpdesk Supervisor.
+- Sauer Incorporated (2008–2012): Associate Systems Administrator.
+- Nauticom Internet Services (2004–2008): Help Desk Support Technician.
+See `resume.md` for detailed responsibilities and `projects.md` for selected project details. Titles and dates are taken from the supplied general résumé.
 
 ## Site navigation
 - `index.html`: Human-readable professional portfolio
