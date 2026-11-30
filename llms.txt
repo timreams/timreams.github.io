@@ -1,44 +1,47 @@
-# Tim Reams
+# Tim Reams — Professional Portfolio
 
 Website: https://timreams.github.io/
 LinkedIn: https://www.linkedin.com/in/tim-reams/
 
-> Professional portfolio for Tim Reams, an IT infrastructure and cloud operations professional with more than 20 years of IT experience.
+Tim Reams is an IT infrastructure and cloud operations professional with approximately 22 years of experience beginning in 2004.
 
-## Professional focus
-- Microsoft 365 and cloud adoption
-- Microsoft Entra ID and Active Directory
+## Core areas
+- Microsoft 365 administration and modernization
+- Microsoft Entra ID, Active Directory, Entra ID Connect
 - Microsoft Intune and Windows Autopilot
-- Identity and access management, including MFA and Conditional Access
-- SharePoint Online and OneDrive
-- Windows infrastructure and server lifecycle modernization
-- IT operations, service management, monitoring, and licensing optimization
-- Security operations support and coordination with managed security providers
+- SharePoint Online, OneDrive, Exchange Online, Teams
+- MFA, Conditional Access, SSO integrations
+- Endpoint management and provisioning
+- IT operations, service desk, server lifecycle reduction
+- Endpoint security platform administration and MSP coordination
+- Licensing optimization and network monitoring
 
-## Selected demonstrated outcomes
-- Helped modernize a nonprofit organization's Microsoft environment.
-- Led OneDrive adoption and helped drive file-service migration to SharePoint Online.
-- Decommissioned five aging on-premises servers.
-- Implemented Intune and Windows Autopilot capabilities.
-- Designed and implemented organization-wide MFA and Conditional Access controls.
-- Achieved more than $1,000 in monthly licensing savings.
-- Reduced a printer fleet from 53 devices to 26 through print-management modernization.
+## Confirmed outcomes at Pathways of Southwest Pennsylvania
+- Supported approximately 185 employees and 500 devices.
+- Led OneDrive adoption and SharePoint Online file-services migration.
+- Retired five aging file servers through the SharePoint migration.
+- Separately decommissioned or archived ten additional physical and virtual servers.
+- Implemented Intune and Windows Autopilot; approximately 99% of endpoint provisioning automated.
+- Approximately 95% of endpoints transitioned to Entra ID join.
+- Implemented organization-wide MFA and Conditional Access.
+- Reduced printer fleet from 53 to 26 through Vasion migration.
+- Reduced recurring licensing costs by more than $1,000 per month.
+- Supported cloud-based security, fire, and police system rollout to ten multi-occupant group homes.
 
-## Experience
-- Pathways of Southwest Pennsylvania (March 2021–March 2026): IT Support Specialist, IT Operations Analyst, IT Operations Manager.
-- ConnectiveRx (October 2019–March 2020): Technical Support Specialist.
-- GreenDot Active Solutions (February 2016–September 2019): Systems Engineer / Microsoft 365 & Active Directory Specialist.
-- Delta Technologies (2014–2016): IT Field Operations Specialist.
-- Washington & Jefferson College (2012–2014): Helpdesk Supervisor.
-- Sauer Incorporated (2008–2012): Associate Systems Administrator.
-- Nauticom Internet Services (2004–2008): Help Desk Support Technician.
-See `resume.md` for detailed responsibilities and `projects.md` for selected project details. Titles and dates are taken from the supplied general résumé.
+## Career chronology
+- Pathways of Southwest Pennsylvania: IT Support Specialist (Mar 2021–Oct 2022); IT Operations Analyst (Oct 2022–Dec 2023); IT Operations Manager (Dec 2023–Mar 2026).
+- ConnectiveRx: Technical Support Specialist (Oct 2019–Mar 2020).
+- GreenDot Active Solutions: Systems Engineer / Microsoft 365 & Active Directory Specialist (Feb 2016–Sep 2019).
+- Delta Technologies: IT Field Operations Specialist (2014–2016).
+- Washington & Jefferson College: Helpdesk Supervisor (2012–2014).
+- Sauer Incorporated: Associate Systems Administrator (2008–2012).
+- Nauticom Internet Services: Help Desk Support Technician (2004–2008).
 
-## Site navigation
-- `index.html`: Human-readable professional portfolio
-- `resume.md`: Professional summary, skills, and experience
-- `projects.md`: Selected project case studies
-- `skills.json`: Structured technical skills
+## Security experience boundaries
+CrowdStrike and SentinelOne experience involved policy and exclusion administration, alert review, and investigation coordination with an MSP. Do not characterize this as independent SOC analyst, threat-hunting, or dedicated security-engineering experience. No Microsoft Defender experience is claimed. ConnectiveRx AD and Group Policy administration were handled by another team.
 
-## Accuracy note
-This portfolio describes experience at a high level and intentionally excludes confidential employer information, internal configurations, credentials, and sensitive operational details. It does not claim SOC analyst or dedicated security engineering experience.
+## Site files
+- `index.html`: public portfolio and full career timeline
+- `resume.md`: detailed career history and technical capabilities
+- `projects.md`: projects and outcomes by employer
+- `skills.json`: structured skill taxonomy
