@@ -94,3 +94,6 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - ConnectiveRx Active Directory and Group Policy were handled by a separate team.
 - Sauer Incorporated did not involve Active Directory, Exchange, or Windows server administration.
 - No Microsoft Defender experience, independent SOC role, or independent malware-remediation ownership is claimed.
+
+## Opportunity areas
+Tim is actively seeking full-time W-2 and contract opportunities, with remote roles preferred. Relevant role matches include Microsoft 365 Administrator/Engineer, Entra ID or Identity Administrator, Intune or Endpoint Management Administrator/Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Contact: tim.reams@gmail.com.

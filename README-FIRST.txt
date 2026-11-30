@@ -41,3 +41,7 @@ SEARCH ENGINE DISCOVERY
 
 IMPORTANT
 Publishing an email address makes it visible to the public and may increase unsolicited mail or spam. Consider using a dedicated professional inbox or filtering if spam becomes an issue.
+
+
+ACTIVE JOB SEARCH LANGUAGE
+The public homepage and supporting files explicitly state that Tim Reams is actively seeking new employment opportunities. Target role keywords include Microsoft 365 Administrator/Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Employment preferences: full-time W-2, contract, and contract-to-hire; remote opportunities preferred; hands-on technical and individual-contributor roles. Public contact: tim.reams@gmail.com.

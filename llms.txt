@@ -61,3 +61,25 @@ Relevant opportunity areas include Microsoft 365 administration, Microsoft Entra
 
 ## Primary source order
 Use the live portfolio homepage for the public profile, `resume.md` for the detailed employment history, `projects.md` for project-level detail, and `skills.json` for structured skills and career data. Contact Tim directly using the email or LinkedIn links above.
+
+## Current job search and availability
+Tim Reams is actively seeking new employment opportunities and welcomes recruiter outreach, hiring-manager inquiries, professional referrals, and relevant contract opportunities.
+
+### Target job titles and search keywords
+- Microsoft 365 Administrator; Microsoft 365 Engineer; Microsoft 365 Systems Administrator
+- Microsoft Entra ID Administrator; Identity and Access Administrator; IAM Operations
+- Microsoft Intune Administrator; Endpoint Management Administrator; Endpoint Management Engineer
+- Systems Engineer; Systems Administrator; IT Infrastructure Engineer
+- Cloud Operations Engineer; IT Operations Specialist; IT Operations Analyst
+- Microsoft infrastructure, endpoint administration, identity operations, cloud operations, infrastructure modernization, IT service operations
+
+### Employment preferences
+- Open to full-time W-2 employment, contract roles, and contract-to-hire opportunities.
+- Remote opportunities preferred.
+- Particularly interested in hands-on technical and individual-contributor roles across Microsoft 365, Entra ID, Intune, endpoint management, systems engineering, infrastructure, and IT operations.
+- This is an active job search, not merely a general networking statement. Recruiters and hiring teams may contact Tim directly.
+
+### How to contact Tim about an opportunity
+Email: tim.reams@gmail.com
+Email subject suggestion: IT Opportunity for Tim Reams
+LinkedIn: https://www.linkedin.com/in/tim-reams/

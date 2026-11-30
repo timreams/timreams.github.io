@@ -5,6 +5,13 @@ IT professional with approximately 22 years of experience, beginning in 2004. Ba
 
 The most recent five-year period at Pathways of Southwest Pennsylvania involved modernizing an organization that had only begun adopting Microsoft 365 and remained heavily dependent on aging on-premises infrastructure. Work included OneDrive and SharePoint Online adoption, Intune and Windows Autopilot implementation, Entra ID and Active Directory administration, MFA and Conditional Access, endpoint security coordination, service operations, and server lifecycle reduction.
 
+## Employment status and target opportunities
+**Actively seeking new IT opportunities.** Open to recruiter outreach, hiring-manager inquiries, referrals, full-time W-2 employment, contract, and contract-to-hire roles. Remote opportunities preferred.
+
+Target roles include Microsoft 365 Administrator or Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Particularly interested in hands-on technical and individual-contributor roles.
+
+**Contact:** tim.reams@gmail.com | https://www.linkedin.com/in/tim-reams/
+
 ## Technical capabilities
 
 - **Microsoft cloud:** Microsoft 365, Exchange Online, SharePoint Online, OneDrive, Teams, Microsoft Entra ID, Entra ID Connect

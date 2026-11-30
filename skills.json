@@ -129,5 +129,43 @@
     "linkedin": "https://www.linkedin.com/in/tim-reams/",
     "website": "https://timreams.github.io/"
   },
-  "github_profile": "https://github.com/timreams"
+  "github_profile": "https://github.com/timreams",
+  "job_search": {
+    "status": "Actively seeking new employment opportunities",
+    "availability_keywords": [
+      "actively seeking employment",
+      "open to work",
+      "open to job opportunities",
+      "available for opportunities",
+      "seeking new IT role",
+      "recruiter outreach welcome",
+      "hiring manager inquiries welcome"
+    ],
+    "target_roles": [
+      "Microsoft 365 Administrator",
+      "Microsoft 365 Engineer",
+      "Microsoft 365 Systems Administrator",
+      "Microsoft Entra ID Administrator",
+      "Identity and Access Administrator",
+      "IAM Operations",
+      "Microsoft Intune Administrator",
+      "Endpoint Management Administrator",
+      "Endpoint Management Engineer",
+      "Systems Engineer",
+      "Systems Administrator",
+      "IT Infrastructure Engineer",
+      "Cloud Operations Engineer",
+      "IT Operations Specialist",
+      "IT Operations Analyst"
+    ],
+    "employment_types": [
+      "Full-time W-2",
+      "Contract",
+      "Contract-to-hire"
+    ],
+    "work_arrangement_preference": "Remote opportunities preferred",
+    "role_preference": "Hands-on technical and individual-contributor roles",
+    "contact_email": "tim.reams@gmail.com",
+    "linkedin_url": "https://www.linkedin.com/in/tim-reams/"
+  }
 }
