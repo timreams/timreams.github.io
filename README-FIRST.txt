@@ -1,13 +1,13 @@
 TIM REAMS PORTFOLIO — DETAILED CAREER HISTORY UPDATE
 
-This package contains the updated GitHub Pages website and supporting career-history files. It incorporates the detailed role descriptions and scope distinctions provided for all nine positions.
+This package refreshes the public portfolio with stronger, more persuasive professional writing while preserving the verified career history, metrics, technical scope, clearances, certifications, job-search preferences, and contact details. The goal is to make the value clear to recruiters and hiring managers—not to inflate titles, invent accomplishments, or claim experience Tim has not performed.
 
 TO UPDATE YOUR LIVE WEBSITE
 1. Download and extract this ZIP on your computer.
 2. Open https://github.com/timreams/timreams.github.io
 3. Choose Add file > Upload files.
 4. Drag all nine extracted files into the GitHub upload area, allowing them to replace the existing files.
-5. Use a commit message such as: Add complete role responsibilities and career details.
+5. Use a commit message such as: Strengthen portfolio messaging and value proposition.
 6. Click Commit changes.
 7. Wait a minute or two, then visit https://timreams.github.io/ and refresh.
 
@@ -44,8 +44,20 @@ Publishing an email address makes it visible to the public and may increase unso
 
 
 ACTIVE JOB SEARCH LANGUAGE
-The public homepage and supporting files explicitly state that Tim Reams is actively seeking new employment opportunities. Target role keywords include Microsoft 365 Administrator/Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Employment preferences: full-time W-2, contract, and contract-to-hire; remote opportunities preferred; hands-on technical and individual-contributor roles. Public contact: tim.reams@gmail.com.
+The public homepage and supporting files explicitly state that Tim Reams is actively seeking new employment opportunities. Target role keywords include Microsoft 365 Administrator/Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Employment preferences: full-time W-2, contract, and contract-to-hire; open to remote opportunities, as well as hybrid and on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area; hands-on technical and individual-contributor roles. Public contact: tim.reams@gmail.com.
 
 
 CREDENTIALS UPDATE
 The site now lists CompTIA Network+ and Security+ as previously earned certifications that expired in 2023, and Pennsylvania Act 34, Act 151, and Act 114 as active background clearances. These are not represented as a government security clearance.
+
+
+VISUAL REFRESH
+This version includes a redesigned split-layout hero, a custom CSS technology visualization, stronger visual hierarchy, improved metric presentation, more dimensional expertise cards, and refined project panels. It preserves your existing career content, job-search messaging, contact information, credentials, clearances, and search metadata.
+
+
+CONTACT SECTION ENHANCEMENT
+The contact section now uses a two-column layout on wider screens. The right-hand Opportunity Snapshot highlights current availability, target technical focus areas, and engagement preferences, with a second direct email call to action. On smaller screens, the panel stacks below the contact copy.
+
+
+WORK ARRANGEMENT UPDATE
+The portfolio now communicates flexibility across remote, hybrid, and on-site opportunities. It specifically identifies the Pennsylvania / Ohio / West Virginia tri-state area for hybrid and on-site roles, so employers are not discouraged from reaching out about local positions.

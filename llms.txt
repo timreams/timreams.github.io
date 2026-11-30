@@ -6,7 +6,7 @@ Public contact email: tim.reams@gmail.com
 Email link: mailto:tim.reams@gmail.com
 GitHub: https://github.com/timreams
 
-Tim Reams is an IT infrastructure, Microsoft cloud, identity, endpoint-management, and IT operations professional with approximately 22 years of experience beginning in 2004.
+Tim Reams is an IT infrastructure and Microsoft cloud professional with approximately 22 years of experience beginning in 2004. His value proposition: he helps organizations make technology more manageable through practical Microsoft modernization, stronger identity and endpoint operations, thoughtful infrastructure lifecycle work, and measurable cost and process improvements. He is actively seeking hands-on IT opportunities and welcomes direct recruiter and hiring-team contact.
 
 ## Career chronology
 - Pathways of Southwest Pennsylvania (Mar 2021–Mar 2026): IT Support Specialist (Mar 2021–Oct 2022); IT Operations Analyst (Oct 2022–Dec 2023); IT Operations Manager (Dec 2023–Mar 2026).
@@ -16,6 +16,13 @@ Tim Reams is an IT infrastructure, Microsoft cloud, identity, endpoint-managemen
 - Washington & Jefferson College (2012–2014): Helpdesk Supervisor.
 - Sauer Incorporated (2008–2012): Associate Systems Administrator.
 - Nauticom Internet Services (2004–2008): Help Desk Support Technician providing dial-up/DSL ISP support, modem/router troubleshooting, email and Windows support, and basic webspace assistance; escalated issues beyond the customer modem to the NOC.
+
+## Why consider Tim for your team
+- Brings approximately 22 years of IT experience across support, systems, managed services, field operations, Microsoft platforms, and IT operations.
+- Has helped modernize a limited-hybrid Microsoft environment through SharePoint Online, OneDrive, Intune, Windows Autopilot, Entra ID, and identity controls.
+- Delivers practical outcomes: approximately 99% automated endpoint provisioning, approximately 95% Entra ID-joined endpoints, five file servers retired through SharePoint migration, and more than $1,000 in recurring monthly licensing savings.
+- Combines hands-on troubleshooting with operational ownership, user support, vendor coordination, and experience supervising two technical support employees.
+- Is interested in hands-on individual-contributor roles where Microsoft infrastructure, cloud operations, endpoint management, identity, and IT service delivery need a capable operator.
 
 ## Pathways highlights
 - Supported approximately 185 employees and 500 devices; supervised two technical support employees as IT Operations Manager.
@@ -84,7 +91,7 @@ Tim Reams is actively seeking new employment opportunities and welcomes recruite
 
 ### Employment preferences
 - Open to full-time W-2 employment, contract roles, and contract-to-hire opportunities.
-- Remote opportunities preferred.
+- Open to remote opportunities, plus hybrid and on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area.
 - Particularly interested in hands-on technical and individual-contributor roles across Microsoft 365, Entra ID, Intune, endpoint management, systems engineering, infrastructure, and IT operations.
 - This is an active job search, not merely a general networking statement. Recruiters and hiring teams may contact Tim directly.
 

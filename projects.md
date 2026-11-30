@@ -1,10 +1,11 @@
 # Career Projects and Operational Work — Tim Reams
 
-This file records the projects, responsibilities, platforms, and scope supplied for the career archive. Employer-confidential configurations are intentionally omitted.
+This is a record of the work behind the résumé: the environments I helped improve, the platforms I worked with, and the outcomes delivered. The strongest theme is practical modernization—making infrastructure more manageable, endpoints easier to provision, identity controls more consistent, and technology spending more deliberate. Employer-confidential configurations are intentionally omitted.
 
 ## Pathways of Southwest Pennsylvania | March 2021 – March 2026
 
 ### IT Operations Manager | December 2023 – March 2026
+*Keeping a lean IT operation moving while improving visibility, security coordination, and the long-term health of the environment.*
 - Managed day-to-day IT operations for approximately 185 employees and 500 devices across laptops, servers, mobile phones, and iPads.
 - Supervised two technical support employees; set priorities, handled escalations, established procedures, and supported employee development.
 - Continued Microsoft Entra ID and Active Directory administration, including identity lifecycle, groups, permissions, and access controls.
@@ -18,6 +19,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - Handled Microsoft 365, endpoint, identity, and infrastructure escalations while shifting routine administration to the support team.
 
 ### IT Operations Analyst | October 2022 – December 2023
+*Building the modern endpoint and identity foundation: centralized management, automated provisioning, and stronger authentication.*
 - Designed and implemented Microsoft Intune, including device enrollment, configuration profiles, compliance policies, application deployment, and endpoint management processes.
 - Implemented Windows Autopilot, automating approximately 99% of endpoint provisioning.
 - Helped transition approximately 95% of endpoints to Entra ID join.
@@ -28,6 +30,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - Continued server retirement, cloud modernization, Microsoft 365 administration, technical projects, escalations, and operational support.
 
 ### IT Support Specialist | March 2021 – October 2022
+*Taking ownership of support and laying the groundwork for a more cloud-oriented organization.*
 - Helped bring helpdesk operations in-house from an underperforming MSP, establishing internal ownership for approximately 185 employees and 500 devices.
 - Led migration of file services to SharePoint Online and OneDrive, enabling retirement of five aging file servers.
 - Participated in the Entra ID Connect migration that continued into and was completed during the Analyst role.
@@ -43,6 +46,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - Starting environment: Exchange had moved from on-premises to Office 365 and Teams was in use, but OneDrive, SharePoint Online, Intune, SSO, and MFA were not yet established capabilities; the organization remained dependent on aging Dell servers.
 
 ## GreenDot Active Solutions | February 2016 – September 2019
+*Helping multiple customers modernize Microsoft platforms in a managed-services environment.*
 **Systems Engineer / Microsoft 365 & Active Directory Specialist**
 - Provided systems engineering and technical support across multiple customer environments in an MSP setting.
 - Supported Office 365 and Azure adoption and Microsoft environment modernization.
@@ -53,6 +57,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - Troubleshot infrastructure and Microsoft platforms across customer environments.
 
 ## ConnectiveRx | October 2019 – March 2020
+*Keeping a 1,500-employee workforce equipped and connected through a period of rapid change.*
 **Technical Support Specialist**
 - Provided internal IT support for approximately 1,500 employees.
 - Deployed and configured laptops and workstations; supported onboarding and offboarding.
@@ -61,6 +66,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - Active Directory and Group Policy were administered by a separate team, not this role.
 
 ## Delta Technologies | 2014 – 2016
+*Taking independent ownership of field technology deployments in demanding, real-world conditions.*
 **IT Field Operations Specialist**
 - Independently installed, calibrated, and maintained water-level and flow sensors on wells, lines, and tanks.
 - Installed, configured, and maintained 4G modems and cellular antennas for remote connectivity and field data transmission.
@@ -68,12 +74,14 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - Worked outdoors and at elevated locations, including water tanks approximately 20 feet high.
 
 ## Washington & Jefferson College | 2012 – 2014
+*Combining end-user support with day-to-day guidance and coordination of student helpdesk staff.*
 **Helpdesk Supervisor**
 - Provided standard helpdesk and end-user technical support.
 - Provided technical training and day-to-day guidance to student workers.
 - Assigned shifts and coordinated student-worker coverage and support responsibilities.
 
 ## Sauer Incorporated | 2008 – 2012
+*Supporting the daily flow of corporate IT service, endpoint support, and software licensing.*
 **Associate Systems Administrator**
 - Supported internal corporate IT operations.
 - Managed the ConnectWise service desk queue, handling tickets and coordinating resolution of employee technology issues.
@@ -82,6 +90,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - This position did **not** include Active Directory, Exchange, or Windows server administration.
 
 ## Nauticom Internet Services | 2004 – 2008
+*Building the customer-support foundation: diagnosing connectivity issues, explaining technical fixes clearly, and knowing when to escalate beyond the customer edge.*
 **Help Desk Support Technician**
 - Provided 100% ISP technical support to residential customers, troubleshooting dial-up and DSL internet connectivity.
 - Diagnosed customer-side connectivity problems involving modems, routers, and the connection between customer equipment and the ISP.
@@ -96,7 +105,7 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 - No Microsoft Defender experience, independent SOC role, or independent malware-remediation ownership is claimed.
 
 ## Opportunity areas
-Tim is actively seeking full-time W-2 and contract opportunities, with remote roles preferred. Relevant role matches include Microsoft 365 Administrator/Engineer, Entra ID or Identity Administrator, Intune or Endpoint Management Administrator/Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Contact: tim.reams@gmail.com.
+Tim is actively seeking full-time W-2 and contract opportunities, including remote opportunities and hybrid or on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area. Relevant role matches include Microsoft 365 Administrator/Engineer, Entra ID or Identity Administrator, Intune or Endpoint Management Administrator/Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Contact: tim.reams@gmail.com.
 
 
 ## Professional credentials and background clearances

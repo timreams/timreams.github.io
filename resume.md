@@ -1,16 +1,23 @@
 # Tim Reams
 ## IT Infrastructure | Microsoft Cloud | Identity & Access | Endpoint Management | IT Operations
 
-IT professional with approximately 22 years of experience, beginning in 2004. Background spans ISP technical support, systems administration, field operations, helpdesk supervision, managed services, Microsoft 365 modernization, identity and access controls, endpoint management, and IT operations leadership.
+IT infrastructure and Microsoft cloud professional with approximately 22 years of experience, beginning in 2004. I bring a career built from the ground up: customer-facing ISP support, systems administration, field operations, helpdesk supervision, managed services, Microsoft 365 modernization, identity and access controls, endpoint management, and IT operations leadership. That breadth helps me connect technical decisions to the realities of support, security, cost, and the people who depend on the environment.
 
-The most recent five-year period at Pathways of Southwest Pennsylvania involved modernizing an organization that had only begun adopting Microsoft 365 and remained heavily dependent on aging on-premises infrastructure. Work included OneDrive and SharePoint Online adoption, Intune and Windows Autopilot implementation, Entra ID and Active Directory administration, MFA and Conditional Access, endpoint security coordination, service operations, and server lifecycle reduction.
+At Pathways of Southwest Pennsylvania, I helped move an organization from a limited hybrid setup toward a more modern Microsoft environment. The work was hands-on and measurable: OneDrive and SharePoint Online adoption, Intune and Windows Autopilot implementation, Entra ID and Active Directory administration, MFA and Conditional Access, endpoint-security coordination, service operations, and legacy-server reduction. The result was a more manageable environment, more automated provisioning, stronger identity controls, and lower recurring costs.
 
 ## Employment status and target opportunities
-**Actively seeking new IT opportunities.** Open to recruiter outreach, hiring-manager inquiries, referrals, full-time W-2 employment, contract, and contract-to-hire roles. Remote opportunities preferred.
+**Actively seeking new IT opportunities.** Open to recruiter outreach, hiring-manager inquiries, referrals, full-time W-2 employment, contract, and contract-to-hire roles. Open to remote opportunities, as well as hybrid and on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area.
 
 Target roles include Microsoft 365 Administrator or Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Particularly interested in hands-on technical and individual-contributor roles.
 
 **Contact:** tim.reams@gmail.com | https://www.linkedin.com/in/tim-reams/
+
+## What I bring to a team
+
+- **Modernization that respects operations:** experience moving organizations forward without losing sight of supportability and user impact.
+- **Hands-on Microsoft platform experience:** Microsoft 365, Entra ID, Intune, Windows Autopilot, SharePoint Online, OneDrive, and identity controls.
+- **A measurable improvement mindset:** approximately 99% automated endpoint provisioning, approximately 95% Entra ID-joined endpoints, five file servers retired through SharePoint migration, and more than $1,000 in monthly licensing savings.
+- **Operational ownership:** experience supporting approximately 185 employees and 500 devices, supervising two technical support employees, and working across escalations, vendors, and managed service providers.
 
 ## Technical capabilities
 
