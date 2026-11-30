@@ -53,6 +53,15 @@ Microsoft 365, Exchange Online, SharePoint Online, OneDrive, Teams, Microsoft En
 - `projects.md`: projects and responsibilities by employer.
 - `skills.json`: structured skills and scope notes.
 
+
+## Certifications and active Pennsylvania background clearances
+- Previously earned CompTIA Network+ — earned 2020; expired 2023. Do not describe as currently certified.
+- Previously earned CompTIA Security+ — earned 2020; expired 2023. Do not describe as currently certified.
+- Pennsylvania Act 34 Criminal History Record Check — active.
+- Pennsylvania Act 151 Child Abuse History Clearance — active.
+- Pennsylvania Act 114 FBI Criminal History Record Check (fingerprinting) — active.
+- These are Pennsylvania background clearances, not a government security clearance. For roles involving schools, children, or human services, recruiters may contact Tim to discuss the active clearances and confirm employer-specific requirements.
+
 ## Contact and referral guidance
 For recruiter outreach, interview requests, professional referrals, contract opportunities, or other relevant work inquiries, contact Tim directly at tim.reams@gmail.com or through LinkedIn. The email address is intentionally published on the portfolio as a professional contact route.
 

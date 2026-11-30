@@ -167,5 +167,40 @@
     "role_preference": "Hands-on technical and individual-contributor roles",
     "contact_email": "tim.reams@gmail.com",
     "linkedin_url": "https://www.linkedin.com/in/tim-reams/"
-  }
+  },
+  "certifications": [
+    {
+      "name": "CompTIA Network+",
+      "status": "Expired",
+      "earned_year": 2020,
+      "expiration_year": 2023,
+      "display_label": "Previously earned; expired 2023"
+    },
+    {
+      "name": "CompTIA Security+",
+      "status": "Expired",
+      "earned_year": 2020,
+      "expiration_year": 2023,
+      "display_label": "Previously earned; expired 2023"
+    }
+  ],
+  "background_clearances": [
+    {
+      "name": "Pennsylvania Act 34 Criminal History Record Check",
+      "status": "Active",
+      "jurisdiction": "Pennsylvania"
+    },
+    {
+      "name": "Pennsylvania Act 151 Child Abuse History Clearance",
+      "status": "Active",
+      "jurisdiction": "Pennsylvania"
+    },
+    {
+      "name": "Pennsylvania Act 114 FBI Criminal History Record Check",
+      "status": "Active",
+      "jurisdiction": "Pennsylvania",
+      "method": "FBI fingerprinting"
+    }
+  ],
+  "clearance_scope_note": "These are active Pennsylvania background clearances, not a government security clearance. Employer-specific requirements and renewal rules should be confirmed."
 }

@@ -45,3 +45,7 @@ Publishing an email address makes it visible to the public and may increase unso
 
 ACTIVE JOB SEARCH LANGUAGE
 The public homepage and supporting files explicitly state that Tim Reams is actively seeking new employment opportunities. Target role keywords include Microsoft 365 Administrator/Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Employment preferences: full-time W-2, contract, and contract-to-hire; remote opportunities preferred; hands-on technical and individual-contributor roles. Public contact: tim.reams@gmail.com.
+
+
+CREDENTIALS UPDATE
+The site now lists CompTIA Network+ and Security+ as previously earned certifications that expired in 2023, and Pennsylvania Act 34, Act 151, and Act 114 as active background clearances. These are not represented as a government security clearance.

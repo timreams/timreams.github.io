@@ -115,6 +115,19 @@ Target roles include Microsoft 365 Administrator or Engineer, Microsoft Entra ID
 - **CompTIA Security+** — earned 2020; expired 2023
 - **CompTIA Network+** — earned 2020; expired 2023
 
+## Certifications and active Pennsylvania background clearances
+
+### Previously earned certifications (expired)
+- **CompTIA Network+** — earned 2020; expired 2023.
+- **CompTIA Security+** — earned 2020; expired 2023.
+
+### Active Pennsylvania background clearances
+- **Act 34** — Pennsylvania Criminal History Record Check; active.
+- **Act 151** — Pennsylvania Child Abuse History Clearance; active.
+- **Act 114** — FBI Criminal History Record Check (fingerprinting); active.
+
+These are Pennsylvania background clearances, not a government security clearance. Employers should confirm whether the existing clearances meet the requirements and recency rules for a specific role.
+
 ## Professional positioning
 Experience is strongest in Microsoft infrastructure, cloud adoption, identity and access administration, endpoint management, and IT operations. Security-related experience includes implementation of identity controls and operational support for endpoint security platforms in coordination with an MSP. This history should not be interpreted as dedicated SOC analyst, threat-hunting, or security-engineering experience.
 

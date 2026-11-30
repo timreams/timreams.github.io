@@ -97,3 +97,17 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 
 ## Opportunity areas
 Tim is actively seeking full-time W-2 and contract opportunities, with remote roles preferred. Relevant role matches include Microsoft 365 Administrator/Engineer, Entra ID or Identity Administrator, Intune or Endpoint Management Administrator/Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Contact: tim.reams@gmail.com.
+
+
+## Professional credentials and background clearances
+
+### Previously earned certifications (expired)
+- CompTIA Network+ — earned 2020; expired 2023.
+- CompTIA Security+ — earned 2020; expired 2023.
+
+### Active Pennsylvania background clearances
+- Pennsylvania Act 34 Criminal History Record Check — active.
+- Pennsylvania Act 151 Child Abuse History Clearance — active.
+- Pennsylvania Act 114 FBI Criminal History Record Check (fingerprinting) — active.
+
+These are state-required background clearances and an FBI fingerprint-based background check, not a government security clearance. Employers should verify suitability for their specific role and applicable renewal requirements.
