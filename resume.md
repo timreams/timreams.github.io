@@ -97,8 +97,10 @@ The most recent five-year period at Pathways of Southwest Pennsylvania involved 
 
 ### Nauticom Internet Services | 2004 – 2008
 **Help Desk Support Technician**
-- Began IT career in ISP technical support.
-- Supported customers with internet-service and related technical-support issues.
+- Provided 100% ISP technical support to residential customers, troubleshooting dial-up and DSL internet connectivity.
+- Diagnosed customer-side connectivity problems involving modems, routers, and the connection between customer equipment and the ISP.
+- Assisted customers with email configuration and troubleshooting, Windows computer issues, and basic personal webspace usage.
+- Handled support through the customer modem; issues requiring investigation beyond the modem or customer-premises connection were escalated to the Network Operations Center (NOC).
 - Nauticom was acquired by Consolidated Communications in 2008; the role is listed under the employer name used during the employment period.
 
 ## Education and certifications

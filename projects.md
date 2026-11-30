@@ -83,7 +83,10 @@ This file records the projects, responsibilities, platforms, and scope supplied 
 
 ## Nauticom Internet Services | 2004 – 2008
 **Help Desk Support Technician**
-- Provided ISP technical support to customers for internet-service and related technical issues.
+- Provided 100% ISP technical support to residential customers, troubleshooting dial-up and DSL internet connectivity.
+- Diagnosed customer-side connectivity problems involving modems, routers, and the connection between customer equipment and the ISP.
+- Assisted customers with email configuration and troubleshooting, Windows computer issues, and basic personal webspace usage.
+- Handled support through the customer modem; issues requiring investigation beyond the modem or customer-premises connection were escalated to the Network Operations Center (NOC).
 
 ## Scope and accuracy notes
 - The five file servers retired through SharePoint migration and the ten additional physical/virtual servers retired or archived later were two separate efforts.

@@ -12,7 +12,7 @@ Tim Reams is an IT infrastructure, Microsoft cloud, identity, endpoint-managemen
 - Delta Technologies (2014–2016): IT Field Operations Specialist.
 - Washington & Jefferson College (2012–2014): Helpdesk Supervisor.
 - Sauer Incorporated (2008–2012): Associate Systems Administrator.
-- Nauticom Internet Services (2004–2008): Help Desk Support Technician.
+- Nauticom Internet Services (2004–2008): Help Desk Support Technician providing dial-up/DSL ISP support, modem/router troubleshooting, email and Windows support, and basic webspace assistance; escalated issues beyond the customer modem to the NOC.
 
 ## Pathways highlights
 - Supported approximately 185 employees and 500 devices; supervised two technical support employees as IT Operations Manager.
@@ -31,7 +31,7 @@ Tim Reams is an IT infrastructure, Microsoft cloud, identity, endpoint-managemen
 - Delta Technologies: independently installed, calibrated, and maintained water-level and flow sensors on wells, lines, and tanks; installed/maintained 4G modems and cellular antennas; field work included elevated water tanks approximately 20 feet high.
 - Washington & Jefferson College: helpdesk support, technical training and day-to-day guidance for student workers, shift assignments and coverage coordination.
 - Sauer Incorporated: ConnectWise service desk queue, endpoint support, software licensing, onboarding/offboarding. This role did not include Active Directory, Exchange, or Windows server administration.
-- Nauticom: ISP technical support.
+- Nauticom: dial-up and DSL ISP technical support; customer modem/router connectivity, email, Windows, and basic webspace support; escalated beyond-modem issues to the NOC.
 
 ## Technical capabilities
 Microsoft 365, Exchange Online, SharePoint Online, OneDrive, Teams, Microsoft Entra ID, Entra ID Connect, Active Directory, Intune, Windows Autopilot, MFA, Conditional Access, SSO, Windows Hello for Business, CrowdStrike, SentinelOne, Auvik, Vasion, Datto, Barracuda, ManageEngine ServiceManagement/ServiceDesk Plus, Sophos, Ubiquiti, ConnectWise, PowerShell, VPN/remote access, endpoint support, service desk operations, server lifecycle management.
