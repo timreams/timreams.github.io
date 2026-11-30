@@ -44,7 +44,7 @@ Publishing an email address makes it visible to the public and may increase unso
 
 
 ACTIVE JOB SEARCH LANGUAGE
-The public homepage and supporting files explicitly state that Tim Reams is actively seeking new employment opportunities. Target role keywords include Microsoft 365 Administrator/Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Employment preferences: full-time W-2, contract, and contract-to-hire; open to remote opportunities, as well as hybrid and on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area; hands-on technical and individual-contributor roles. Public contact: tim.reams@gmail.com.
+The public homepage and supporting files explicitly state that Tim Reams is actively seeking new employment opportunities. Target role keywords include Microsoft 365 Administrator/Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Employment preferences: full-time W-2, contract, and contract-to-hire; open to remote opportunities, as well as hybrid and on site roles throughout the Pennsylvania, Ohio, and West Virginia tri state region; hands-on technical and individual-contributor roles. Public contact: tim.reams@gmail.com.
 
 
 CREDENTIALS UPDATE
@@ -60,4 +60,4 @@ The contact section now uses a two-column layout on wider screens. The right-han
 
 
 WORK ARRANGEMENT UPDATE
-The portfolio now communicates flexibility across remote, hybrid, and on-site opportunities. It specifically identifies the Pennsylvania / Ohio / West Virginia tri-state area for hybrid and on-site roles, so employers are not discouraged from reaching out about local positions.
+The portfolio now communicates flexibility across remote, hybrid, and on site opportunities. It specifically identifies the Pennsylvania, Ohio, and West Virginia tri state region for hybrid and on site roles, so employers are not discouraged from reaching out about local positions.

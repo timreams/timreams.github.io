@@ -105,7 +105,7 @@ This is a record of the work behind the résumé: the environments I helped impr
 - No Microsoft Defender experience, independent SOC role, or independent malware-remediation ownership is claimed.
 
 ## Opportunity areas
-Tim is actively seeking full-time W-2 and contract opportunities, including remote opportunities and hybrid or on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area. Relevant role matches include Microsoft 365 Administrator/Engineer, Entra ID or Identity Administrator, Intune or Endpoint Management Administrator/Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Contact: tim.reams@gmail.com.
+Tim is actively seeking full-time W-2 and contract opportunities, including remote opportunities and hybrid or on site roles throughout the Pennsylvania, Ohio, and West Virginia tri state region. Relevant role matches include Microsoft 365 Administrator/Engineer, Entra ID or Identity Administrator, Intune or Endpoint Management Administrator/Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Contact: tim.reams@gmail.com.
 
 
 ## Professional credentials and background clearances

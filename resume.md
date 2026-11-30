@@ -6,7 +6,7 @@ IT infrastructure and Microsoft cloud professional with approximately 22 years o
 At Pathways of Southwest Pennsylvania, I helped move an organization from a limited hybrid setup toward a more modern Microsoft environment. The work was hands-on and measurable: OneDrive and SharePoint Online adoption, Intune and Windows Autopilot implementation, Entra ID and Active Directory administration, MFA and Conditional Access, endpoint-security coordination, service operations, and legacy-server reduction. The result was a more manageable environment, more automated provisioning, stronger identity controls, and lower recurring costs.
 
 ## Employment status and target opportunities
-**Actively seeking new IT opportunities.** Open to recruiter outreach, hiring-manager inquiries, referrals, full-time W-2 employment, contract, and contract-to-hire roles. Open to remote opportunities, as well as hybrid and on-site roles throughout the Pennsylvania, Ohio, and West Virginia tri-state area.
+**Actively seeking new IT opportunities.** Open to recruiter outreach, hiring-manager inquiries, referrals, full-time W-2 employment, contract, and contract-to-hire roles. Open to remote opportunities, as well as hybrid and on site roles throughout the Pennsylvania, Ohio, and West Virginia tri state region.
 
 Target roles include Microsoft 365 Administrator or Engineer, Microsoft Entra ID / Identity Administrator, Microsoft Intune / Endpoint Management Administrator or Engineer, Systems Engineer, Systems Administrator, IT Infrastructure Engineer, Cloud Operations Engineer, IT Operations Specialist, and IT Operations Analyst. Particularly interested in hands-on technical and individual-contributor roles.
 
