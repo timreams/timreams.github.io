@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Permit search discovery by OpenAI search.
+User-agent: OAI-SearchBot
+Allow: /
+
+# Do not permit GPTBot training crawler.
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://YOUR-GITHUB-USERNAME.github.io/sitemap.xml

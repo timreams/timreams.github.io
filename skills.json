@@ -1,0 +1,37 @@
+{
+  "name": "Tim Reams",
+  "headline": "IT Infrastructure and Cloud Operations Professional",
+  "experience_years": 20,
+  "specialties": [
+    "Microsoft 365",
+    "Microsoft Entra ID",
+    "Microsoft Intune",
+    "Windows Autopilot",
+    "Active Directory",
+    "SharePoint Online",
+    "OneDrive",
+    "Identity and Access Management",
+    "Multi-Factor Authentication",
+    "Conditional Access",
+    "Single Sign-On",
+    "Windows Server",
+    "Hyper-V",
+    "PowerShell",
+    "Endpoint Management",
+    "IT Operations",
+    "Infrastructure Modernization",
+    "Licensing Optimization"
+  ],
+  "tools_and_platforms": [
+    "CrowdStrike",
+    "SentinelOne",
+    "Auvik",
+    "Vasion",
+    "ManageEngine ServiceDesk",
+    "Datto",
+    "Barracuda"
+  ],
+  "security_experience_scope": "Endpoint security tooling, alert review and investigation coordinated with managed service providers, and deployment of identity and access controls. Not represented as dedicated SOC analyst or security engineer experience.",
+  "profile_url": "https://YOUR-GITHUB-USERNAME.github.io/",
+  "linkedin_url": "ADD_PUBLIC_LINKEDIN_URL"
+}
