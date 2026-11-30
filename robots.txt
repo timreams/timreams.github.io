@@ -9,4 +9,4 @@ Allow: /
 User-agent: GPTBot
 Disallow: /
 
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/sitemap.xml
+Sitemap: https://timreams.github.io/sitemap.xml
