@@ -122,5 +122,12 @@
     "No Microsoft Defender experience is claimed."
   ],
   "profile_url": "https://timreams.github.io/",
-  "linkedin_url": "https://www.linkedin.com/in/tim-reams/"
+  "linkedin_url": "https://www.linkedin.com/in/tim-reams/",
+  "public_contact": {
+    "email": "tim.reams@gmail.com",
+    "email_uri": "mailto:tim.reams@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/tim-reams/",
+    "website": "https://timreams.github.io/"
+  },
+  "github_profile": "https://github.com/timreams"
 }

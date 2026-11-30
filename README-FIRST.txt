@@ -21,3 +21,23 @@ Important accuracy distinctions included in this version:
 - Sauer Incorporated did not include Active Directory, Exchange, or Windows server administration.
 - Endpoint isolation and remediation at Pathways were coordinated with technicians and the MSP.
 - CrowdStrike/SentinelOne work is not represented as independent SOC or threat-hunting work; no Microsoft Defender experience is claimed.
+
+
+PUBLIC CONTACT INFORMATION
+The website now publicly displays tim.reams@gmail.com as a clickable email link. The same address is included in the Person structured data, llms.txt, and skills.json. This was added at your direction.
+
+GITHUB REPOSITORY DISCOVERY SETTINGS
+After uploading and committing these files, open the repository Settings / General page and update the About section:
+- Description: IT infrastructure and Microsoft cloud operations professional with 22 years of experience in Microsoft 365, Entra ID, Intune, endpoint management, and infrastructure modernization.
+- Website: https://timreams.github.io/
+- Suggested topics: it-infrastructure, microsoft-365, microsoft-entra-id, microsoft-intune, windows-autopilot, cloud-operations, endpoint-management, identity-and-access-management, it-operations
+
+SEARCH ENGINE DISCOVERY
+- In Google Search Console, add https://timreams.github.io/ as a URL-prefix property, complete ownership verification, and submit https://timreams.github.io/sitemap.xml.
+- In Bing Webmaster Tools, add the site, complete ownership verification, and submit the same sitemap.
+- These submissions help discovery; they do not guarantee indexing, ranking, AI citations, or recruiter contact.
+- Keep the repository public and the Pages site published.
+- robots.txt allows general crawlers and explicitly allows OAI-SearchBot. GPTBot remains disallowed.
+
+IMPORTANT
+Publishing an email address makes it visible to the public and may increase unsolicited mail or spam. Consider using a dedicated professional inbox or filtering if spam becomes an issue.

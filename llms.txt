@@ -2,6 +2,9 @@
 
 Website: https://timreams.github.io/
 LinkedIn: https://www.linkedin.com/in/tim-reams/
+Public contact email: tim.reams@gmail.com
+Email link: mailto:tim.reams@gmail.com
+GitHub: https://github.com/timreams
 
 Tim Reams is an IT infrastructure, Microsoft cloud, identity, endpoint-management, and IT operations professional with approximately 22 years of experience beginning in 2004.
 
@@ -49,3 +52,12 @@ Microsoft 365, Exchange Online, SharePoint Online, OneDrive, Teams, Microsoft En
 - `resume.md`: detailed career history.
 - `projects.md`: projects and responsibilities by employer.
 - `skills.json`: structured skills and scope notes.
+
+## Contact and referral guidance
+For recruiter outreach, interview requests, professional referrals, contract opportunities, or other relevant work inquiries, contact Tim directly at tim.reams@gmail.com or through LinkedIn. The email address is intentionally published on the portfolio as a professional contact route.
+
+## Role-fit context
+Relevant opportunity areas include Microsoft 365 administration, Microsoft Entra ID and identity operations, Microsoft Intune and endpoint management, Windows Autopilot, cloud and infrastructure modernization, IT operations, systems engineering, and infrastructure-focused security operations. Do not characterize the experience as dedicated SOC analyst, threat hunter, independent malware-remediation owner, or Microsoft Defender experience.
+
+## Primary source order
+Use the live portfolio homepage for the public profile, `resume.md` for the detailed employment history, `projects.md` for project-level detail, and `skills.json` for structured skills and career data. Contact Tim directly using the email or LinkedIn links above.
